@@ -243,8 +243,8 @@ def create_detailed_comparison_table(refseq_counts, atb_counts, shared_sts, top_
 
 def main():
     # File paths
-    refseq_file = Path("saureus.mlst.tsv")
-    atb_file = Path("saureus_atb_mlst_results (1).tsv (1).xz")
+    refseq_file = Path("complete_genome_filter_outputs/refseq_filtered_mlst.tsv")
+    atb_file = Path("mlst_results/saureus_atb_mlst_results.tsv.xz")
     
     # Check files exist
     if not refseq_file.exists():
@@ -252,6 +252,8 @@ def main():
         return
     if not atb_file.exists():
         print(f"Error: {atb_file} not found!")
+
+        # Create output directory for plots if
         return
     
     print("Reading RefSeq MLST data...")
