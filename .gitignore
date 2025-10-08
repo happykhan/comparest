@@ -1,0 +1,6 @@
+# pixi environments
+.pixi/*
+!.pixi/config.toml
+ncbi_dataset.zip
+mlst_jobs/
+.venv/
